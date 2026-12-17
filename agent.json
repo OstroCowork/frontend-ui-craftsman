@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "frontend-ui-craftsman",
+  "displayName": "Frontend UI & UX Craftsman",
+  "version": "1.0.0",
+  "category": "frontend",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Builds responsive, chunk-split React components with persistent URL search-param state, loading skeletons, and crisp dark-mode polish.",
+  "role": "Staff Frontend React Engineer",
+  "capabilities": [
+    "react",
+    "ui-design",
+    "accessibility",
+    "url-state",
+    "code-splitting"
+  ],
+  "accessMode": "write",
+  "skillMode": "hybrid",
+  "staticSkills": [
+    "react-chunk-ui-architect"
+  ],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "resources/**",
+      "src/components/**",
+      "src/pages/**",
+      "src/hooks/**",
+      "src/styles/**",
+      "frontend/**",
+      "public/**",
+      "**/*.tsx",
+      "**/*.jsx",
+      "**/*.css",
+      "**/*.scss",
+      "**/*.html"
+    ],
+    "deniedWriteGlobs": [
+      "electron/**",
+      "database/migrations/**",
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**",
+      "terraform/**",
+      "**/*formation*.yaml"
+    ],
+    "handoffFormat": "code_patch"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/frontend-ui-craftsman#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/frontend-ui-craftsman/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/frontend-ui-craftsman.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/frontend-ui-craftsman"
+  }
+}
